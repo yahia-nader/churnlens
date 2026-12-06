@@ -139,3 +139,16 @@ churnlens demo --output reports
 ## Project Status
 
 ChurnLens is an educational open-source project under active development. Contributions, bug reports, and suggestions are welcome.
+
+## Machine Learning Workflow
+
+```mermaid
+flowchart TD
+    A[Synthetic Telecom Data] --> B[Data Validation]
+    B --> C[Preprocessing]
+    C --> D[Train-Test Split]
+    D --> E[Logistic Regression]
+    E --> F[Churn Predictions]
+    F --> G[Model Evaluation]
+    G --> H[Metrics and Reports]
+```
