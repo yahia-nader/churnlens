@@ -97,3 +97,62 @@ Please submit substantive, independently useful changes. Do not create artificia
 ## License
 
 MIT. See [LICENSE](LICENSE).
+<<<<<<< HEAD
+=======
+
+
+## Architecture
+
+ChurnLens follows a modular Python project structure:
+
+```text
+churnlens/
+├── src/
+│   └── churnlens/
+│       ├── data.py
+│       ├── model.py
+│       ├── cli.py
+│       └── __init__.py
+├── tests/
+│   ├── test_data.py
+│   └── test_model.py
+├── examples/
+│   └── basic_usage.py
+├── docs/
+│   ├── METHODOLOGY.md
+│   └── ROADMAP.md
+├── pyproject.toml
+└── README.md
+```
+
+### Development
+
+Run the test suite:
+
+```bash
+python -m pytest -v
+```
+
+Run the demonstration:
+
+```bash
+churnlens demo --output reports
+```
+
+## Project Status
+
+ChurnLens is an educational open-source project under active development. Contributions, bug reports, and suggestions are welcome.
+
+## Machine Learning Workflow
+
+```mermaid
+flowchart TD
+    A[Synthetic Telecom Data] --> B[Data Validation]
+    B --> C[Preprocessing]
+    C --> D[Train-Test Split]
+    D --> E[Logistic Regression]
+    E --> F[Churn Predictions]
+    F --> G[Model Evaluation]
+    G --> H[Metrics and Reports]
+```
+>>>>>>> origin/main
